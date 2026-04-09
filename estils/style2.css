@@ -1,0 +1,36 @@
+*{
+    padding: 5px;
+    margin: 5px;
+}
+body{
+    background-color: #c9c9e9;
+}
+.padre{
+    background-color: rgb(96, 96, 96);
+    display: grid;
+    border-radius: 18px;
+    grid-template-columns: 3fr 3fr 3fr;
+    grid-template-rows: 120px 0.5fr 5fr 60px ;
+    grid-template-areas: "tit tit tit"
+                         "nav nav nav"
+                         "con con con"
+                         "footer footer footer";
+}
+.Name{
+    grid-area: tit;
+    background-color: gray;
+    border-radius: 18px 18px 0 0;
+}
+.menu{
+grid-area: nav;
+background-color: rgb(146, 146, 146);
+}
+.contenido{
+    background-color: rgb(169, 169, 169);
+    grid-area: con;
+}
+.footer{
+grid-area: footer;
+background-color: gray;
+text-align: center;
+}
